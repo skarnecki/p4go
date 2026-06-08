@@ -407,6 +407,12 @@ SetProg( P4GoClientApi* api, char* prog )
 }
 
 void
+SetOs( P4GoClientApi* api, char* os )
+{
+    api->SetOs( os );
+}
+
+void
 SetProtocol( P4GoClientApi* api, char* protocol, char* value )
 {
     return api->SetProtocol( protocol, value );

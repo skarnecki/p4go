@@ -156,6 +156,13 @@ P4GoClientApi::SetCwd( const char* c )
 }
 
 void
+P4GoClientApi::SetOs( const char* c )
+{
+    StrRef os( c );
+    client.SetOs( &os );
+}
+
+void
 P4GoClientApi::SetTicketFile( const char* p )
 {
     client.SetTicketFile( p );

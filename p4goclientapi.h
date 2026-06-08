@@ -79,6 +79,8 @@ class P4GoClientApi
 
     void SetLanguage( const char* l ) { client.SetLanguage( l ); }
 
+    void SetOs( const char* c );
+
     void SetPassword( const char* p ) { client.SetPassword( p ); }
 
     void SetPort( const char* p ) { client.SetPort( p ); }
